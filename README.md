@@ -1,6 +1,11 @@
 # Atelier Eureka Server
 
-Équipe : _noms des membres ici_
+Équipe : Selim khaldi  
+         ahmed bouallegue
+         Dhia allegui 
+         yasmine fehri 
+         abdalah ghrissa
+         yassine wesleti
 
 ## Lancement
 
